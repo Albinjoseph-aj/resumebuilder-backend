@@ -1,0 +1,34 @@
+{
+  "resumes": [
+    {
+      "personalDetails": {
+        "name": "",
+        "title": "",
+        "location": ""
+      },
+      "contactDetails": {
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "years": ""
+      },
+      "professionalDetails": {
+        "jobTitle": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "",
+      "id": 1
+    }
+  ],
+  "history": []
+}
